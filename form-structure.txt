@@ -1,0 +1,165 @@
+# 📝 Google Form Structure - Copy This Exactly
+
+## Form Title
+Event Ticket Registration
+
+## Form Description
+Register for the event and receive your digital ticket via email. Please fill out all required fields.
+
+---
+
+## SECTION 1: Personal Information
+
+### Question 1: Full Name *
+- Type: Short answer
+- Required: Yes
+- Validation: None
+
+### Question 2: Gender *
+- Type: Multiple choice
+- Required: Yes
+- Options:
+  - Male
+  - Female
+  - Other
+  - Prefer not to say
+
+### Question 3: Phone Number *
+- Type: Short answer
+- Required: Yes
+- Validation: Regular expression → Matches → ^\+?[0-9]{10,15}$
+- Error message: Please enter a valid phone number
+
+### Question 4: Email Address *
+- Type: Short answer
+- Required: Yes
+- Validation: Regular expression → Email address
+- Error message: Please enter a valid email address
+
+### Question 5: Date of Birth *
+- Type: Date
+- Required: Yes
+
+---
+
+## SECTION 2: Event & Ticket Details
+
+### Question 6: Event Selection *
+- Type: Dropdown
+- Required: Yes
+- Options:
+  - Main Event
+  - Workshop Session
+  - Concert Night
+  - VIP Gala Dinner
+  - Networking Mixer
+  - Full Conference Pass
+
+### Question 7: Ticket Type *
+- Type: Dropdown
+- Required: Yes
+- Options:
+  - VIP
+  - Regular
+  - Sponsor
+  - Guest
+  - Early Bird
+  - Student
+
+### Question 8: Role *
+- Type: Dropdown
+- Required: Yes
+- Options:
+  - Participant
+  - Staff
+  - Media
+  - Volunteer
+  - Performer
+  - Speaker
+  - Sponsor Representative
+
+### Question 9: Entry Day *
+- Type: Dropdown
+- Required: Yes
+- Options:
+  - Day 1 Only
+  - Day 2 Only
+  - Day 3 Only
+  - Full Event (All Days)
+  - Weekend Pass
+
+---
+
+## SECTION 3: Additional Preferences
+
+### Question 10: T-Shirt Size
+- Type: Dropdown
+- Required: No
+- Options:
+  - XS
+  - S
+  - M
+  - L
+  - XL
+  - XXL
+  - XXXL
+
+### Question 11: Food Preference
+- Type: Dropdown
+- Required: No
+- Options:
+  - No Preference
+  - Vegetarian
+  - Non-Vegetarian
+  - Vegan
+  - No Pork
+  - No Beef
+  - Halal
+  - Kosher
+  - Gluten-Free
+
+### Question 12: Need Transportation?
+- Type: Multiple choice
+- Required: No
+- Options:
+  - Yes
+  - No
+
+### Question 13: Accommodation Needed?
+- Type: Multiple choice
+- Required: No
+- Options:
+  - Yes
+  - No
+
+---
+
+## Form Settings (Click Settings gear icon)
+
+### General
+- ✅ Collect email addresses
+- ✅ Limit to 1 response
+- ✅ Response receipts: Always
+
+### Presentation
+- ✅ Show progress bar
+- ✅ Shuffle question order: OFF
+- Confirmation message: "Thank you! Your ticket will be sent to your email within 5 minutes."
+
+---
+
+## 🎨 Customize Appearance
+
+1. Click the **palette icon** (top right)
+2. Choose your event colors
+3. Add header image (1600 x 400 px recommended)
+4. Select font style
+
+---
+
+## ✅ After Creating Form
+
+1. Click **"Send"** button
+2. Copy the form link
+3. Share with attendees
+4. Responses will appear in linked Google Sheet
